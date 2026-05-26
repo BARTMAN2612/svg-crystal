@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+<rect width="1200" height="1200" fill="white"/>
+<path d="M600 80 L820 300 L850 760 L600 1120 L350 760 L380 300 Z"
+fill="#34145f"/>
+
+<g>
+<polygon points="600,140 770,380 650,520 470,420" fill="#dbc5f5"/>
+<polygon points="600,140 850,520 650,520" fill="#8f47e8"/>
+<polygon points="470,420 650,520 470,700 340,680" fill="#b07be8"/>
+<polygon points="650,520 850,520 870,700 740,760" fill="#5220b8"/>
+<polygon points="470,700 600,1020 600,820 420,680" fill="#8d48e0"/>
+<polygon points="600,820 600,1020 780,700 740,760" fill="#6a31cf"/>
+<polygon points="650,520 760,700 600,920 500,720" fill="#c89df4"/>
+<polygon points="500,720 650,520 470,700" fill="#a96ee7"/>
+<polygon points="760,700 650,520 870,700" fill="#7b39da"/>
+<polygon points="600,820 500,720 650,520 760,700" fill="#b47bf0" opacity="0.9"/>
+</g>
+</svg>
